@@ -63,6 +63,7 @@ npm start
 - Multi-language Support
 
 ---
+Note: Due to project constraints, the complete source code is not publicly available. Screenshots and project overview are provided for demonstration purposes.
 
 ## Author
-[Your Name]
+Pamuru Sai Sowmya
